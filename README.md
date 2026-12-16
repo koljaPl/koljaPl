@@ -8,7 +8,7 @@ I'm a passionate coder born in 2010, focusing on modern web, ML and system devel
 - **Main Languages**:
   - Go (net/http, Chi, Gin)
   - C++ (Competetive Programming, Systems Programming, Compiler Dev/Design and Language Design)
-  - Python (ML and Backend: ML, Data Analysis, FastAPI, Scripting)
+  - Python (ML and Backend: ML, Data Analysis, Scripting)
 - **Location**: Currently studying and working in Germany.
 
 Programming/Math/Physics enthusiast ✌️ Let's build something awesome! (and Blazingly fast)
